@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="menu">
+            <ul>
+                <li class="item1">LENGTH CONVERTER</li>
+                <li class="item">TEMPERATURE CONVERTER</li>
+            </ul>
+        </div>
+        <div class="comput" style="vertical-align: center;">
+            <div class="closed1 open">
+                <h1 class="heading">LENGTH CONVERTER</h1>
+                <div>
+                    <input id="Len" class="Input" type="number" required>
+                    <span class="dropdown-dist">
+                        <span class="drop-dist">Select the unit</span>
+                        <ul class="list-dist">
+                            <li>Millimeter</li>
+                            <li>Centimeter</li>
+                            <li>Decimeter</li>
+                            <li>Meter</li>
+                            <li>Decameter</li>
+                            <li>Hectometer</li>
+                            <li>Kilometer</li>
+                        </ul>
+                    </span> = <span id="LenOut" class="output"></span>
+                    <span class="dropdown2-dist">
+                        <span class="drop2-dist">Select the Unit</span>
+                        <ul class="list2-dist">
+                            <li>Millimeter</li>
+                            <li>Centimeter</li>
+                            <li>Decimeter</li>
+                            <li>Meter</li>
+                            <li>Decameter</li>
+                            <li>Hectometer</li>
+                            <li>Kilometer</li>
+                        </ul>
+                    </span><br><br>
+                    <button class="button" id="Button1" type="submit">Convert</button>
+                </div>
+            </div>
+            <div class="closed2">
+                <h1 class="heading">TEMPERATURE CONVERTER</h1>
+                <div>
+                    <input id="Temp" class="Input" type="number">
+                    <span class="dropdown-temp">
+                        <span class="drop-temp">Select unit</span>
+                        <ul class="list-temp">
+                            <li><sup>o</sup>C</li>
+                            <li><sup>o</sup>F</li>
+                        </ul>
+                    </span>
+                    = <span id="temp" class="output"></span>
+                    <span class="dropdown2-temp">
+                        <span class="drop2-temp">Select unit</span>
+                        <ul class="list2-temp">
+                            <li><sup>o</sup>C</li>
+                            <li><sup>o</sup>F</li>
+                        </ul>
+                    </span><br><br>
+                    <button class="button" id="Button3" type="submit">Convert</button>
+                </div>
+            </div>
+        </div>
+        <script src="converter.js"></script>
+        <script src="menu.js"></script>
+</body>
+
+</html>
